@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "fanti",
+    "name": "Fanti",
     "slug": "fanti",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -11,7 +11,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0b3d26",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +20,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "backgroundColor": "#0f5132",
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "fanti"
   }
 }

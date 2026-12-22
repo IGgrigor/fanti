@@ -39,3 +39,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# app builds made by scripts/build-apps.sh
+/builds
