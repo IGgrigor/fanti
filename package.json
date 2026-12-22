@@ -43,5 +43,6 @@
   "private": true,
   "jest": {
     "preset": "jest-expo"
-  }
+  },
+  "license": "UNLICENSED"
 }
